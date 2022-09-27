@@ -44,9 +44,14 @@ Pear & Lotus is inspired by Peach & Lily, a Korean skincare website for skincare
 * As a logged in or logged out user I want to be able to see a products' page.
 * As a logged in user I want to be able to create a products' page, update product information, or delete a product page if the product is no longer existing.
 
+### Cart
+
+* As a logged in user, I should be able to see my cart and the quantity of products with total price.
+* I am able to add/delete the quantity of products 
+
 ### Purchases
 
-* As a logged in user, I should be able to see my cart, my purchase history, and the review I left for the product.
+* As a logged in user, I should be able to see my purchase history, and the review I left for each product.
 
 ### Search / Filters
 
